@@ -142,18 +142,7 @@ const ProfilePage = () => {
                     <span>Tranh Đông Hồ</span>
                   </div>
                 )}
-                {userData.items.quanho && (
-                  <div className="item-card owned">
-                    <img src={co} alt="Quan Họ" />
-                    <span>Quan Họ</span>
-                  </div>
-                )}
-                {userData.items.trongdong && (
-                  <div className="item-card owned">
-                    <img src={co} alt="Trống Đồng" />
-                    <span>Trống Đồng</span>
-                  </div>
-                )}
+               
               </div>
             </div>
             
