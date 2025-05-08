@@ -159,7 +159,7 @@ const Morse = () => {
       try {
         const token = localStorage.getItem('token');
         const username = localStorage.getItem('username');
-        const response = await fetch('/api/users/stats/me', {
+        const response = await fetch('https://wda-be-1.onrender.com/api/users/stats/me', {
           method: 'POST',
           mode: 'cors',
           headers: {
@@ -188,7 +188,7 @@ const Morse = () => {
       try {
         const token = localStorage.getItem('token');
         const username = localStorage.getItem('username');
-        const response = await fetch('/api/users/stats/set', {
+        const response = await fetch('https://wda-be-1.onrender.com/api/users/stats/set', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
