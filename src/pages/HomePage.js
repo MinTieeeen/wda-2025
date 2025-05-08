@@ -308,6 +308,20 @@ useEffect(() => {
           src="/images/tong-quan.png"
           alt=""
         />
+
+<div className="tong-quan-box">
+<img
+          className="info-title"
+          src="/images/info-title.png"
+          alt=""
+        />
+
+  <div className="info-content">
+    Dự án "Hành trình di sản" ứng dụng công nghệ số để bảo tồn và phát huy giá trị di sản văn hóa Việt Nam thông qua việc số hóa cổ vật và tái hiện các câu chuyện lịch sử một cách sống động. Hướng đến học sinh, sinh viên, người yêu văn hóa và bạn bè quốc tế, dự án nhằm tạo nền tảng tương tác trực quan, truyền cảm hứng yêu nước và góp phần gìn giữ bản sắc dân tộc trong thời đại số.
+  </div>
+</div>
+
+
        <img
           className="tinh-nang-chinh"
           src="/images/tinh-nang-chinh.png"
@@ -375,6 +389,11 @@ useEffect(() => {
 src="/images/goldframe.png" alt="goldframe" />
 
 
+<div className="tong-quan-box-2">
+  <div className="tong-quan-content-2">
+    Hành trình Di sản mang sứ mệnh gìn giữ và lan tỏa những giá trị văn hóa Việt Nam bằng cách kết hợp giữa tinh thần truyền thống và sức mạnh của công nghệ số. Di sản không chỉ là những thứ cũ kỹ nằm trong quá khứ, mà là phần hồn của dân tộc – cần được sống lại, chạm tới, và truyền cảm hứng cho thế hệ hôm nay. Dự án hướng đến việc tạo ra những trải nghiệm nhập vai, sáng tạo và gần gũi, để mỗi người trẻ đều có thể thấu hiểu cội nguồn, tự hào về bản sắc và trở thành người kế tiếp câu chuyện của cha ông theo cách của riêng mình.
+  </div>
+</div>
 
 <img className='last'
 src="/images/last-page.png" alt="lastpage" />

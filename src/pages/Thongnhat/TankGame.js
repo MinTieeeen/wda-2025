@@ -440,6 +440,8 @@ const TankGame = () => {
               padding: '10px 15px',
               borderRadius: '15px',
               boxShadow: '0 4px 8px rgba(0, 0, 0, 0.3)',
+              fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif',
+              
               border: '2px solid #B22222',
             }}>
               {/* Icon xe tăng địch */}
@@ -458,7 +460,7 @@ const TankGame = () => {
                 color: '#fff',
                 fontWeight: 'bold',
                 fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif',
-                letterSpacing: '0.5px',
+                
                 textShadow: '1px 1px 2px #000',
               }}>
                 Mục tiêu bị hạ: <span style={{ color: '#FF6B6B' }}>{score}</span> / {BOUND}

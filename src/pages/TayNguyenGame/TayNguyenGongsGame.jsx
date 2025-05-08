@@ -29,7 +29,6 @@ import {
 
 // Game styles
 const GameContainer = styled.div`
-
   width: 100vw;
   height: 100vh;
   position: relative;
@@ -41,6 +40,12 @@ const GameContainer = styled.div`
   align-items: center;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 
+  @media (max-width: 768px) {
+    flex-direction: column;
+    height: 100dvh;
+    min-height: 100dvh;
+    padding: 0;
+  }
 `;
 
 const VillageScene = styled.div`
@@ -54,6 +59,14 @@ const VillageScene = styled.div`
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
   margin: auto;
+
+  @media (max-width: 768px) {
+    border-radius: 0;
+    box-shadow: none;
+    width: 100vw;
+    height: 100dvh;
+    min-height: 100dvh;
+  }
 `;
 
 const CharacterPortrait = styled.div`
@@ -68,6 +81,11 @@ const CharacterPortrait = styled.div`
   right: ${props => props.$right || "auto"};
   top: ${props => props.$top || "auto"};
   z-index: 1;
+
+  @media (max-width: 768px) {
+    width: 180px;
+    height: 180px;
+  }
 `;
 
 const DialogBox = styled.div`
@@ -85,6 +103,15 @@ const DialogBox = styled.div`
   left: ${props => props.$position === 'left' ? '5%' : '25%'};
   display: flex;
   flex-direction: column;
+
+  @media (max-width: 768px) {
+    width: 95vw;
+    left: 2.5vw !important;
+    bottom: 8vw;
+    font-size: 0.95rem;
+    max-height: 180px;
+    padding: 0;
+  }
 `;
 
 const DialogHeader = styled.div`
@@ -596,6 +623,7 @@ const LoadingMessage = styled.p`
   font-style: italic;
   opacity: ${props => props.visible ? '1' : '0'};
   transition: opacity 0.5s ease;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 `;
 
 const GoongIcon = styled.div`
