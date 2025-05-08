@@ -231,8 +231,13 @@ const Morse = () => {
             popup: 'swal2-morse-success',
           },
         });
-        await updateUserStats("money");
-        await updateUserStats("exp");
+        await Promise.all([
+          updateUserStats("exp"),
+          updateUserStats("money")
+      ]);
+       
+
+
       } else {
         sethint1(true);
         sethint2(false);
@@ -264,8 +269,12 @@ const Morse = () => {
             popup: 'swal2-morse-success',
           },
         });
-        await updateUserStats("money");
-        await updateUserStats("exp");
+
+        await Promise.all([
+          updateUserStats("exp"),
+          updateUserStats("money")
+      ]);
+
       } else {
         sethint2(true);
         sethint1(false);
