@@ -2044,8 +2044,10 @@ const TayNguyenGongsGame = () => {
         setMinigamePieces(updatedPieces);
         
         // Update user stats for correct answer
-        await updateUserStats("exp");
-        await updateUserStats("money");
+        await Promise.all([
+          updateUserStats("exp"),
+          updateUserStats("money")
+      ]);
         
         // Show success dialog
         setShowMinigame(false);
