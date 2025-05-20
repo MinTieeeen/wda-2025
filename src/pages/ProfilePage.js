@@ -73,7 +73,7 @@ const ProfilePage = () => {
 
   useEffect(() => {
     fetchUserData();
-  });
+  },[]);
 
   const handleLogout = () => {
     localStorage.removeItem('username');
